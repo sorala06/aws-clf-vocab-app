@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: aws-clf-vocab
+    runtime: docker
+    plan: free
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 3000
+      - key: NOTION_PARENT_TYPE
+        value: database
+      - key: NOTION_WORD_PROP
+        value: 用語
+      - key: NOTION_MEANING_PROP
+        value: 意味
+      - key: NOTION_CATEGORY_PROP
+        value: カテゴリ
+      - key: NOTION_MEMO_PROP
+        value: メモ
+      - key: NOTION_SOURCE_PROP
+        value: 出典
+      - key: NOTION_DATE_PROP
+        value: 最終更新
+      - key: NOTION_TOKEN
+        sync: false
+      - key: NOTION_TARGET_ID
+        sync: false
+      - key: APP_PASSWORD
+        sync: false
